@@ -1,0 +1,25 @@
+# Variables d'environnement et secrets
+.env
+.env.*
+.env.local
+.env*.local
+!.env.example
+
+# Clés et certificats locaux
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Dépendances et sorties locales
+node_modules/
+.next/
+out/
+dist/
+coverage/
+
+# Fichiers temporaires
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
